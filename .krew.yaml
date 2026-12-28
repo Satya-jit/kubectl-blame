@@ -1,0 +1,46 @@
+# Krew manifest — not yet submitted to the krew index.
+# Fill in the release URLs and sha256 sums when the first release is cut
+# (krew-release-bot can automate this), then open a PR against
+# kubernetes-sigs/krew-index.
+apiVersion: krew.googlecontainertools.github.com/v1alpha2
+kind: Plugin
+metadata:
+  name: blame
+spec:
+  version: v0.1.0
+  homepage: https://github.com/Satya-jit/kubectl-blame
+  shortDescription: Who changed this resource last — GitOps or by hand?
+  description: |
+    kubectl-blame reads metadata.managedFields and answers, in plain
+    English, who touched a resource last, when, which fields they own,
+    and whether ownership is mixed between GitOps and kubectl hand
+    edits (drift risk). Works for any kind, cluster-scoped included.
+  platforms:
+    - selector:
+        matchLabels:
+          os: linux
+          arch: amd64
+      uri: https://github.com/Satya-jit/kubectl-blame/releases/download/v0.1.0/kubectl-blame_linux_amd64.tar.gz
+      sha256: "0000000000000000000000000000000000000000000000000000000000000000"
+      bin: kubectl-blame
+    - selector:
+        matchLabels:
+          os: linux
+          arch: arm64
+      uri: https://github.com/Satya-jit/kubectl-blame/releases/download/v0.1.0/kubectl-blame_linux_arm64.tar.gz
+      sha256: "0000000000000000000000000000000000000000000000000000000000000000"
+      bin: kubectl-blame
+    - selector:
+        matchLabels:
+          os: darwin
+          arch: arm64
+      uri: https://github.com/Satya-jit/kubectl-blame/releases/download/v0.1.0/kubectl-blame_darwin_arm64.tar.gz
+      sha256: "0000000000000000000000000000000000000000000000000000000000000000"
+      bin: kubectl-blame
+    - selector:
+        matchLabels:
+          os: darwin
+          arch: amd64
+      uri: https://github.com/Satya-jit/kubectl-blame/releases/download/v0.1.0/kubectl-blame_darwin_amd64.tar.gz
+      sha256: "0000000000000000000000000000000000000000000000000000000000000000"
+      bin: kubectl-blame
