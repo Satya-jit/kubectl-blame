@@ -4,6 +4,8 @@
 tells you who touched it last, when, and whether it was GitOps or
 someone with kubectl and good intentions.
 
+![kubectl-blame demo](docs/image.gif)
+
 ```console
 $ kubectl blame deploy/checkout -n prod
 prod/Deployment/checkout
